@@ -258,5 +258,4 @@ MIT License — free to use, modify, and distribute.
 - Dataset: Stephan Matzka, HTW Berlin — AI4I 2020 Predictive Maintenance Dataset
 - UCI Machine Learning Repository
 - SHAP by Scott Lundberg (Microsoft Research)
-#   A I - P r e d i c t i v e - M a i n t e n a n c e - I o T  
- 
+#
