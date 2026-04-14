@@ -79,7 +79,50 @@ AI-Predictive-Maintenance-IoT/
 ├── .gitignore
 └── README.md
 ```
+## 📊 Model Evaluation & Visualizations
 
+### 📉 Class Distribution
+![Class Distribution](outputs/class_distribution.png)
+
+---
+
+### 🔥 Confusion Matrix
+![Confusion Matrix](outputs/confusion_matrix.png)
+
+---
+
+### 📈 ROC Curve
+![ROC Curve](outputs/roc_curve.png)
+
+---
+
+### 🧠 Correlation Heatmap
+![Correlation Heatmap](outputs/correlation_heatmap.png)
+
+---
+
+### ⚙️ Sensor Trends
+![Sensor Trends](outputs/sensor_trends.png)
+
+---
+
+### 📦 Sensor Boxplots
+![Sensor Boxplots](outputs/sensor_boxplots.png)
+
+---
+
+### ⚠️ Failure Distribution
+![Failure Distribution](outputs/failure_distribution.png)
+
+---
+
+### ⏳ Failure Timeline
+![Failure Timeline](outputs/failure_timeline.png)
+
+---
+
+### 🧠 SHAP Summary (Feature Importance)
+![SHAP Summary](outputs/shap_summary.png)
 ---
 
 ## ⚙️ System Architecture
